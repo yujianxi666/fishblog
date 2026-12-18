@@ -1,7 +1,11 @@
-name = "fishblog"
+name = "fishblog-lumen"
 main = "src/index.ts"
 compatibility_date = "2024-12-01"
 compatibility_flags = ["nodejs_compat"]
+
+routes = [
+  { pattern = "lumencraft.us.ci", custom_domain = true }
+]
 
 [vars]
 BLOG_TITLE = "FishBlog"
@@ -15,5 +19,5 @@ BLOG_DESCRIPTION = "A minimal blog on Cloudflare Workers"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "fishblog-db"
+database_name = "fishblog-lumen-db"
 database_id = "placeholder-replace-after-creation"
